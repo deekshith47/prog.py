@@ -1,6 +1,10 @@
 pipeline {
     agent any
 
+    environment {
+        PATH = "C:\\Users\\Deekshith Gowda N\\AppData\\Local\\Programs\\Python\\Python314;C:\\Users\\Deekshith Gowda N\\AppData\\Local\\Programs\\Python\\Python314\\Scripts;${env.PATH}"
+    }
+
     stages {
 
         stage('Checkout') {
